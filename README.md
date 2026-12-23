@@ -32,15 +32,15 @@ I'm passionate about building **real-world AI solutions** with an eye for impact
   Modular, role-based event platform for conference managers, attendees, and speakers to handle sessions, feedback, and certificates.  
   <br><b>Tech:</b> Java, MVC, Swing, JSON
 
-- **Sentiment Analysis for Mental Health:**  
+- **[Sentiment Analysis for Mental Health](https://github.com/mohamedhelmy21/mental-health-sentiment-analysis):**  
   Text classifiers (NLP) to detect mental health status from social media (Logistic Regression, Naive Bayes).  
   <br><b>Result:</b> 94% accuracy.
 
-- **Asthma Disease Classification:**  
+- **[Asthma Disease Classification](https://github.com/mohamedhelmy21/asthma-disease-classification):**  
   ML pipeline for asthma diagnosis from clinical and environmental data (SVM, KNN, PCA, imbalanced data handling).
 
 - **More:**  
-  Object recognition (CNNs on CIFAR-10), Multi-agent Q-learning simulation, Smart Home ML Environment Manager.
+  [Object recognition](https://github.com/mohamedhelmy21/cifar10-cnn-classifier) (CNNs on CIFAR-10), [Multi-agent Q-learning simulation](https://github.com/mohamedhelmy21/multi-agent-q-learning), [Smart Home ML Environment Manager](https://github.com/mohamedhelmy21/smart-home-adaptive-environment).
 
 ---
 
