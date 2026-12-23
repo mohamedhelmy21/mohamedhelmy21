@@ -24,7 +24,7 @@ I'm passionate about building **real-world AI solutions** with an eye for impact
 
 ## 🏆 Highlights
 
-- **AI Personal Trainer (Graduation Project):**  
+- **[AI Personal Trainer](https://github.com/mohamedhelmy21/ai-personal-trainer) (Graduation Project):**  
   Hybrid AI system for personalized fitness & nutrition plans, using FastAPI, rule-based logic, Retrieval-Augmented Generation (RAG), and an LLM-powered chatbot.  
   <br><b>Tech:</b> Python, FastAPI, LangChain, OpenAI API, FAISS, NLP
 
