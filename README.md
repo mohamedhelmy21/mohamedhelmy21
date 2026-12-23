@@ -1,115 +1,74 @@
 <h1 align="center">Hi 👋, I'm Mohamed Hossam</h1>
+<p align="center"><b>AI Engineer | LLM Agents, RAG & Full-Stack</b></p>
 <p align="center">
-  <a href="https://linkedin.com/in/mohamed-hossam-21o">
-    <img src="https://img.shields.io/badge/LinkedIn-blue?logo=linkedin&style=flat-square" alt="LinkedIn" />
-  </a>
-  <a href="https://github.com/mohamedhelmy21">
-    <img src="https://img.shields.io/badge/GitHub-222?logo=github&style=flat-square" alt="GitHub" />
-  </a>
+  <a href="https://linkedin.com/in/mohamed-hossam-21o"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square" alt="LinkedIn" /></a>
+  <a href="https://family-park.pages.dev/en/"><img src="https://img.shields.io/badge/Live_work-Family_Park-1b7a2f?style=flat-square" alt="Live work: Family Park" /></a>
 </p>
 
----
+I build and deploy LLM agents, RAG pipelines and full-stack web apps, from a Microsoft Teams assistant at Siemens to the digital guest platform of a 70+ acre park in Cairo.
 
-**Ambitious Computer Science graduate specializing in Artificial Intelligence**  
-🎓 University of Hertfordshire, May 2025 | 🟢 GPA: 4.5/4.5 (Top of Class)  
-📍 Based in Cairo, Egypt | 💌 mohamedhossam211003@gmail.com
-
----
-
-## 🧑‍💻 About Me
-
-I'm passionate about building **real-world AI solutions** with an eye for impact and user needs. I thrive on solving meaningful problems using machine learning, LLMs, and modern software stacks (including FastAPI and cloud platforms). I believe in clear communication, collaboration, and always staying curious.
+🎓 BSc (Hons) Computer Science (AI), University of Hertfordshire: First Class Honours, ranked 1st in cohort (GPA 4.5/4.5)  
+☁️ Microsoft Certified: Azure Administrator Associate (AZ-104)  
+📍 Cairo, Egypt | 💌 mohamedhossam211003@gmail.com
 
 ---
 
-## 🏆 Highlights
+## 🎡 Featured: Family Park digital platform
 
-- **[AI Personal Trainer](https://github.com/mohamedhelmy21/ai-personal-trainer) (Graduation Project):**  
-  Hybrid AI system for personalized fitness & nutrition plans, using FastAPI, rule-based logic, Retrieval-Augmented Generation (RAG), and an LLM-powered chatbot.  
-  <br><b>Tech:</b> Python, FastAPI, LangChain, OpenAI API, FAISS, NLP
+Four live apps for a 70+ acre entertainment park, built as the sole engineer and running at zero infrastructure cost on Cloudflare.
 
-- **Conference Management System:**  
-  Modular, role-based event platform for conference managers, attendees, and speakers to handle sessions, feedback, and certificates.  
-  <br><b>Tech:</b> Java, MVC, Swing, JSON
-
-- **[Sentiment Analysis for Mental Health](https://github.com/mohamedhelmy21/mental-health-sentiment-analysis):**  
-  Text classifiers (NLP) to detect mental health status from social media (Logistic Regression, Naive Bayes).  
-  <br><b>Result:</b> 94% accuracy.
-
-- **[Asthma Disease Classification](https://github.com/mohamedhelmy21/asthma-disease-classification):**  
-  ML pipeline for asthma diagnosis from clinical and environmental data (SVM, KNN, PCA, imbalanced data handling).
-
-- **More:**  
-  [Object recognition](https://github.com/mohamedhelmy21/cifar10-cnn-classifier) (CNNs on CIFAR-10), [Multi-agent Q-learning simulation](https://github.com/mohamedhelmy21/multi-agent-q-learning), [Smart Home ML Environment Manager](https://github.com/mohamedhelmy21/smart-home-adaptive-environment).
+| App | What it does |
+|---|---|
+| **[Official website](https://family-park.pages.dev/en/)** | Prices, attractions and visit planning in Arabic and English (Astro) |
+| **[Digital map](https://family-park-map.pages.dev/)** | GPS wayfinding across 62 points of interest, with A* walking routes calculated in the browser (JavaScript, MapLibre GL JS) |
+| **[AI assistant](https://family-park-ai-assistant.familyparkdigitalservices.workers.dev/)** | Bilingual RAG chatbot with fallback across three LLM providers (Gemini, Groq, Mistral) and WhatsApp handoff |
+| **[Guest services](https://family-park-complaints.pages.dev/)** | Complaints and suggestions, with a dashboard for staff |
 
 ---
 
-## 🛠️ Tech Stack & Tools
+## 🚀 Projects
 
-<p align="left">
-  <a href="https://www.python.org"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/></a>
-  <a href="https://fastapi.tiangolo.com/"><img src="https://cdn.worldvectorlogo.com/logos/fastapi-1.svg" alt="fastapi" width="40" height="40"/></a>
-  <a href="https://www.java.com"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/></a>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/></a>
-  <a href="https://www.cprogramming.com/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/></a>
-  <a href="https://azure.microsoft.com/en-in/"><img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="azure" width="40" height="40"/></a>
-  <a href="https://git-scm.com/"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/></a>
-  <a href="https://pandas.pydata.org/"><img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/></a>
-  <a href="https://scikit-learn.org/"><img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="40" height="40"/></a>
-  <a href="https://www.tensorflow.org"><img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40"/></a>
-  <a href="https://pytorch.org/"><img src="https://www.vectorlogo.zone/logos/pytorch/pytorch-icon.svg" alt="pytorch" width="40" height="40"/></a>
-  <a href="https://www.oracle.com/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/oracle/oracle-original.svg" alt="oracle" width="40" height="40"/></a>
-  <a href="https://opencv.org/"><img src="https://www.vectorlogo.zone/logos/opencv/opencv-icon.svg" alt="opencv" width="40" height="40"/></a>
-  <a href="https://www.gnu.org/software/bash/"><img src="https://www.vectorlogo.zone/logos/gnu_bash/gnu_bash-icon.svg" alt="bash" width="40" height="40"/></a>
-  <a href="https://seaborn.pydata.org/"><img src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg" alt="seaborn" width="40" height="40"/></a>
-  <!-- Add or remove logos as needed for your main skills -->
-</p>
+- **[AI Personal Trainer](https://github.com/mohamedhelmy21/ai-personal-trainer)** (graduation project, paper under peer review at *Informatics and Health*)  
+  Rule-based engines build weekly workout and meal plans from 617 exercises and about 100 culturally curated foods. A GPT-4o RAG layer and chatbot then validate, explain and edit them.  
+  `Python` `FastAPI` `LangChain` `FAISS` `OpenAI API`
 
----
+- **[Resume Builder](https://github.com/mohamedhelmy21/resume-builder)**  
+  ATS-friendly resume editor with live A4 preview and PDF export, running entirely in the browser.  
+  `JavaScript` `HTML` `CSS`
 
-## ☁️ Certifications
+- **[Conference Management System](https://github.com/mohamedhelmy21/Conference-Management-System-)**  
+  Desktop platform with separate roles for conference managers, attendees and speakers.  
+  `Java` `Swing` `MVC`
 
-- **Microsoft Azure Administrator Associate** (2025)  
-  Credential ID: B1760E7CBC754EE3
+### Machine learning
+
+| Project | Highlight |
+|---|---|
+| **[Mental Health Sentiment Analysis](https://github.com/mohamedhelmy21/mental-health-sentiment-analysis)** | 94% accuracy with Logistic Regression, compared with Naive Bayes |
+| **[CIFAR-10 CNN Classifier](https://github.com/mohamedhelmy21/cifar10-cnn-classifier)** | 87% test accuracy from grayscale images |
+| **[Multi-Agent Q-Learning](https://github.com/mohamedhelmy21/multi-agent-q-learning)** | Sharing one Q-table more than halved the steps needed in early training |
+| **[Asthma Classification](https://github.com/mohamedhelmy21/asthma-disease-classification)** | Why 95% accuracy can be meaningless on imbalanced medical data |
+| **[Smart Home Environment](https://github.com/mohamedhelmy21/smart-home-adaptive-environment)** | Predicting indoor temperature and humidity with LSTM, Random Forest and Linear Regression |
 
 ---
 
 ## 👥 Experience
 
-- **Cloud Track Intern @ PwC ETIC** (2025–Present):  
-  Microsoft Azure, cloud resource management, security, enterprise IT workflows.
-- **IT Help Desk / Network Admin Intern @ Teleperformance** (2022):  
-  IT infrastructure support and troubleshooting.
-- **Audio Transcription Reviewer & Transcriber @ Linguistix Tank** (2020)
+- **Full-Stack / AI Engineer, Family Park** (Jan 2026 – Present, national service)  
+  Designed, built and documented the four apps above.
+- **AI/ML Engineer Intern, Siemens Digital Industries Software** (Jul – Aug 2025)  
+  Built the MVP of an LLM-powered Microsoft Teams agent that runs tasks, answers questions about long group chats and sends automated reports (Python, FastAPI, Azure).
+- **Cloud Track Intern, PwC Egypt (ETIC)** (Jan – Jul 2025)  
+  Six-month Microsoft Azure track covering resource management, identity, networking and security.
+
+**Leadership:** President of Enactus UH-GAF (2024–2025), leading 120+ members · Tech Advisor at Paradigm Shift Academy (2022–Present)
 
 ---
 
-## 🚀 Leadership & Activities
+## 🛠️ Skills
 
-- **President, Enactus UH-GAF** (2024–Present) — Led 120+ members on tech-for-impact projects
-- **Vice President & Project Management Head, Enactus UH-GAF** (2021–2024)
-- **Tech Advisor, Paradigm Shift Academy** (2022–Present)
-- **Alabakera TV Competition Finalist** (2021)
-
----
-
-## 🌐 Connect with Me
-
-- [LinkedIn](https://linkedin.com/in/mohamed-hossam-21o)
-- [GitHub](https://github.com/mohamedhelmy21)
-- Email: mohamedhossam211003@gmail.com
-
----
-
-<details>
-  <summary><b>More About My Projects, Skills, and Approach</b></summary>
-  <br>
-  - Languages: Python, Java, JavaScript, C, HTML, CSS  
-  - Frameworks/Tools: FastAPI, TensorFlow, Keras, scikit-learn, NumPy, Pandas, FAISS, SentenceTransformers, LangChain, OpenAI API, Azure, Oracle SQL, PL/SQL, NLTK  
-  - Concepts: Machine Learning, Deep Learning, NLP, Reinforcement Learning, CNNs, RNNs, Q-Learning, PCA, Cloud Computing, Agile  
-  - Soft Skills: Problem Solving, Teamwork, Critical Thinking, Communication, Time Management
-</details>
-
----
-
-*Open to collaborations, research, and new challenges in AI, cloud, and software engineering!*
+- **AI & LLMs:** LLM agents, multi-agent systems, RAG, prompt engineering, LangChain, OpenAI and Gemini APIs, Hugging Face, FAISS, vector search
+- **Machine learning:** scikit-learn, TensorFlow, Keras, NLP, deep learning, reinforcement learning, NumPy, Pandas
+- **Software:** Python, JavaScript, Java, SQL, HTML, CSS, FastAPI, REST APIs, Astro, Git
+- **Cloud:** Microsoft Azure, Cloudflare
+- **Languages:** Arabic (native), English (fluent)
